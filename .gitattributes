@@ -1,0 +1,6 @@
+# Preserve Unix LF line endings on CSVs and SQL scripts for MySQL LOAD DATA LOCAL INFILE
+*.csv text eol=lf
+*.sql text eol=lf
+*.md text eol=lf
+*.xlsx binary
+*.png binary

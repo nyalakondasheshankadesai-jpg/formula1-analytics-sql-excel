@@ -1,0 +1,33 @@
+# Untouched raw CSV archive (15 original files incl. 2025-2026 practice_sessions.csv)
+raw_backup/
+
+# Microsoft Excel temporary lock and backup files
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+~$*.xlsb
+*.tmp
+*.temp
+*.bak
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs, environment secrets, and editor swap files
+*.log
+.env
+.env.*
+*.swp
+*.swo
