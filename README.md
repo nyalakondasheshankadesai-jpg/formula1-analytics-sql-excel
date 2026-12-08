@@ -1,6 +1,8 @@
 # Formula 1 Performance & Strategy Analytics (1950–2024)
 
-> **End-to-end SQL Data Engineering & Microsoft Excel BI Analytics** spanning **75 FIA Formula 1 World Championship seasons (`1950–2024`)**, **1,125 Grands Prix**, **25,394 race entries**, and **698,614 verified rows** across 14 relational tables.
+> Formula 1 has 75 years of incredible data—nearly 700,000 rows covering everything from 1950s races where teammates shared cars to millisecond pit-lane stops in 2024. Working with raw exports directly in Excel slows everything down and hides messy edge cases (like pre-1900 driver birthdates, mixed pit-stop time formats, and incomplete 2025–2026 entries).
+
+So I built a clean two-step workflow using SQL and Excel: MySQL 8.0 handles all the heavy cleaning, relationship checks, and historical calculations, and Excel connects to those views via Power Query to power an interactive, dark-mode pit-wall dashboard.
 
 ![MySQL 8.0](https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Microsoft Excel BI](https://img.shields.io/badge/Microsoft%20Excel-BI%20Dashboard-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
